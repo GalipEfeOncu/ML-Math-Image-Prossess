@@ -1,16 +1,28 @@
-# 📸 ML Matematik Temelleri ve Görüntü İşleme - Dönem Ödevi
+# Image Gradient and Edge Detection
 
-Bu proje, Bilgisayarlı Görü (Computer Vision) ve Makine Öğrenmesi (ML) algoritmalarının temelinde yatan matematiksel işlemleri simüle etmek amacıyla hazırlanmıştır. Hazır bir ML kütüphanesi kullanılmadan, saf C# kodu ve matris operasyonları ile **Kenar Bulma (Edge Detection)** işlemi gerçekleştirilmiştir.
+A Windows Forms coursework exercise showing how image edges emerge from local pixel differences.
 
-## 🚀 Proje Özellikleri
-* **Kütüphanesiz Yaklaşım:** Görüntü işleme kütüphaneleri yerine doğrudan piksel matrisleri üzerinde matematiksel işlemler (türev alma) uygulanmıştır.
-* **Sobel Mantığı:** Piksellerin renk yoğunluk farkları hesaplanarak, yapay zekanın görüntüleri algılamasındaki ilk adım olan "Feature Extraction" (Özellik Çıkarımı) manuel olarak kodlanmıştır.
-* **Performans:** Büyük resimlerde bile döngülerin optimize çalışması hedeflenmiştir.
+**Status:** Coursework · **Stack:** C# · .NET 8 · Windows Forms · System.Drawing
 
-## 🛠 Kullanılan Teknolojiler
-* **Dil:** C# (.NET Framework)
-* **Arayüz:** Windows Forms (WinForms)
-* **Yöntem:** `System.Drawing` ve Temel Matematik Algoritmaları
+## What it does
 
-## 🧠 Nasıl Çalışır?
-Uygulama, yüklenen resmin her bir pikselini gezer ve komşu piksellerle arasındaki renk farkını (gradient) hesaplar. Bu işlem, görüntüdeki ani renk değişimlerini (kenarları) ortaya çıkararak resmi analiz edilebilir bir veri matrisine dönüştürür.
+- Loads a bitmap and displays it alongside a grayscale edge image.
+- Computes horizontal and vertical central differences from the red channel and combines their magnitudes per pixel.
+
+## Getting started
+
+On Windows, install the .NET 8 SDK and open the [Visual Studio solution](./ML_Math_Image_Prossess/ML_Math_Image_Prossess.sln). Restore the project's dependencies and press **F5**.
+
+Load a JPG, PNG or BMP image, then apply the filter.
+
+## Project structure
+
+- [`Form1.cs`](./ML_Math_Image_Prossess/Form1.cs) contains image loading and the gradient calculation.
+
+## Scope and limitations
+
+The filter operates on an 800 × 600 working image using a direct finite-difference implementation.
+
+## License
+
+See [LICENSE](./LICENSE).
